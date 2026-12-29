@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NetPulse — On-Device Network Security Scanner</title>
+  <meta name="description" content="NetPulse is an Android network diagnostics and security auditing app featuring TCP port scanning, mDNS/SSDP discovery, interactive topology map, Watchlist alerts, DNS/HTTP audit, and local-only scan reports." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">&#9673;</span>
+        <span>NetPulse</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#tools">Live Tools</a>
+        <a href="#compare">Android vs Web</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">ANDROID 7.0+ &bull; NO ROOT &bull; ZERO ADS</span>
+          <h1>Network security clarity, <span class="gradient-text">built like Nmap.</span></h1>
+          <p>
+            NetPulse turns your Android phone or tablet into a calm, honest network diagnostic toolkit: TCP port scanning, mDNS/SSDP device discovery, interactive topology maps, baseline port-diff alerts, TLS inspection, and instant 3-step fix guides.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#tools">Try Live Web Tools</a>
+            <a class="btn btn-secondary" href="privacy.html">Play Store Privacy Policy</a>
+          </div>
+        </div>
+
+        <div class="terminal-card" aria-label="Example NetPulse console output">
+          <div class="terminal-dots" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-amber"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <div class="term-line"><span class="term-prompt">$</span> netpulse -sT -sV 192.168.1.1</div>
+          <div class="term-line">Resolved target &rarr; 192.168.1.1 (28 TCP ports queued)</div>
+          <div class="term-line"><span class="term-open">OPEN</span> &nbsp; 53/tcp &nbsp; domain &nbsp; (4ms)</div>
+          <div class="term-line"><span class="term-open">OPEN</span> &nbsp; 80/tcp &nbsp; http &nbsp;&nbsp;&nbsp; (6ms) | RouterOS</div>
+          <div class="term-line"><span class="term-open">OPEN</span> &nbsp; 443/tcp  https &nbsp;&nbsp; (9ms) | TLSv1.3 &bull; 184d valid</div>
+          <div class="term-line"><span class="term-warn">DIFF</span> &nbsp; Baseline matched &bull; 0 unexpected ports</div>
+          <div class="term-line"><span class="term-prompt">$</span> Score: 92/100 &bull; Looks Safe &bull; Saved locally</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-value">3</div>
+            <div class="stat-label">Normal Android permissions only</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">70+</div>
+            <div class="stat-label">Port signatures &amp; 3-step fixes</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Local-only Room scan history</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Export formats: TXT, JSON, CSV, MD</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill pill-cyan">EVERYTHING IN THE ANDROID APP</span>
+          <h2>Simple for home users. Powerful for engineers.</h2>
+          <p>Switch instantly between Simple Mode (plain-English verdicts &amp; fix steps) and Pro Mode (live console, raw banners, and TLS cipher suites).</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">TCP</div>
+            <h3>Port Scanner &amp; TLS Check</h3>
+            <p>Quick, Web, Infra, 1–1024, Custom ranges, and saved profiles with banner grabbing, expiry checks, risk ratings, and 3-step remediation advice.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">MAP</div>
+            <h3>Smart LAN &amp; Topology Map</h3>
+            <p>Runs mDNS (NsdManager), SSDP multicast, and TCP probes in parallel to find friendly device names and visualize your network graph.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">MON</div>
+            <h3>Watchlist &amp; Wake-on-LAN</h3>
+            <p>Save routers, NAS boxes, or servers. Check UP/DOWN status, detect new open ports against a baseline, and send UDP magic packets.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">DNS</div>
+            <h3>DNS, HTTP Audit &amp; Latency</h3>
+            <p>Cloudflare DoH records, HTTP security header grading (A+ to F) with raw header view, and TCP latency sparklines with jitter &amp; loss.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">DIFF</div>
+            <h3>Scan Diff &amp; Multi-Export</h3>
+            <p>Automatically compares repeat scans to flag newly opened or closed ports. Export via Share, Copy, or zero-permission file save.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">PRIV</div>
+            <h3>Play-Ready &amp; Privacy First</h3>
+            <p>No ads, no accounts, no location or storage permissions. Package ID: <code>com.aistudio.netpulse.kqvrmt</code>. Responsible authorized use only.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill">LIVE BROWSER UTILITIES</span>
+          <h2>Test real network tools right here.</h2>
+          <p>These tools run directly in your browser with real math and public DoH/IP/RDAP registries—zero fake data.</p>
+        </div>
+
+        <div class="tools-shell">
+          <div class="tab-row" role="tablist">
+            <button class="tab-btn active" data-tab="subnet" type="button">Subnet / CIDR</button>
+            <button class="tab-btn" data-tab="dns" type="button">DNS Lookup (DoH)</button>
+            <button class="tab-btn" data-tab="intel" type="button">IP ASN &amp; RDAP</button>
+          </div>
+
+          <div class="tool-pane active" id="pane-subnet">
+            <div class="input-row">
+              <input type="text" id="subnet-input" value="192.168.1.0/24" placeholder="192.168.1.0/24" aria-label="IPv4 CIDR input" />
+              <button class="btn btn-primary" id="subnet-btn" type="button">Calculate</button>
+            </div>
+            <div id="subnet-result"></div>
+          </div>
+
+          <div class="tool-pane" id="pane-dns">
+            <div class="input-row">
+              <input type="text" id="dns-input" placeholder="example.com" aria-label="Domain name" />
+              <select id="dns-type" aria-label="DNS Record Type">
+                <option value="A">A</option>
+                <option value="AAAA">AAAA</option>
+                <option value="MX">MX</option>
+                <option value="TXT">TXT</option>
+                <option value="NS">NS</option>
+                <option value="CNAME">CNAME</option>
+              </select>
+              <button class="btn btn-primary" id="dns-btn" type="button">Query</button>
+            </div>
+            <div id="dns-result"></div>
+          </div>
+
+          <div class="tool-pane" id="pane-intel">
+            <div class="input-row">
+              <input type="text" id="intel-input" placeholder="8.8.8.8 or example.com" aria-label="IP or domain" />
+              <button class="btn btn-primary" id="intel-btn" type="button">Inspect</button>
+              <button class="btn btn-secondary" id="myip-btn" type="button">My IP</button>
+            </div>
+            <div id="intel-result"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill pill-amber">TECHNICAL TRANSPARENCY</span>
+          <h2>Android App vs Web Browser</h2>
+          <p>Browsers block raw sockets and local multicast for security. That's why full scanning lives in the Android app.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>NetPulse Android App</th>
+                <th>Static Website (Browser)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Subnet / CIDR Calculator</td>
+                <td class="yes">Yes (Offline)</td>
+                <td class="yes">Yes (Live above)</td>
+              </tr>
+              <tr>
+                <td>DNS Lookup (DoH) &amp; IP/RDAP</td>
+                <td class="yes">Yes</td>
+                <td class="yes">Yes (Live above)</td>
+              </tr>
+              <tr>
+                <td>TCP Port Scan, Banners &amp; TLS Cert Check</td>
+                <td class="yes">Yes (Direct sockets)</td>
+                <td class="partial">Needs backend API server</td>
+              </tr>
+              <tr>
+                <td>HTTP Security Header Audit</td>
+                <td class="yes">Yes (Full headers)</td>
+                <td class="partial">Needs backend proxy (CORS)</td>
+              </tr>
+              <tr>
+                <td>LAN /24 Sweep, mDNS &amp; SSDP Names</td>
+                <td class="yes">Yes</td>
+                <td class="no">Blocked by browser sandbox</td>
+              </tr>
+              <tr>
+                <td>Wi-Fi Signal (dBm / Band) &amp; Wake-on-LAN</td>
+                <td class="yes">Yes</td>
+                <td class="no">Android / local app only</td>
+              </tr>
+              <tr>
+                <td>Watchlist Alerts &amp; Room Scan History</td>
+                <td class="yes">Yes (On-device DB)</td>
+                <td class="no">App feature</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 NetPulse &bull; Authorized network diagnostics only.</div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

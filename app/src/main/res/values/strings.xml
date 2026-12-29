@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">NetPulse</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_history">History</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_start_scan">Start Scan</string>
+    <string name="action_stop_scan">Stop Scan</string>
+    <string name="action_scan_subnet">Discover Hosts</string>
+    <string name="action_scan_ports">Scan Ports</string>
+    <string name="action_share_report">Share Report</string>
+    <string name="action_copy_report">Copy Report</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_clear_history">Clear All</string>
+    <string name="notice_authorized_use">Authorized networks only. Use responsibly on systems you own or have permission to audit.</string>
+    <string name="empty_history_title">No scan reports yet</string>
+    <string name="empty_history_subtitle">Run a port scan on a host or discover devices on your local network to build your security report log.</string>
+</resources>
